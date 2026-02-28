@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  /* Fonts */
+  --font-sans: var(--font-inter), 'Montserrat', Arial, sans-serif;
+  --font-serif: var(--font-playfair), 'Cormorant Garamond', Georgia, serif;
+
+  /* Forest Mist Palette */
+  --color-mist-light: #CAD2C5;
+  --color-mist-mid: #84A98C;
+  --color-mist-dark: #52796F;
+  --color-mist-deep: #354F52;
+  --color-mist-bg: #2F3E46;
+
+  --color-background: #2F3E46;
+  --color-foreground: #CAD2C5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Darker tone to hide gaps between curves */
+  }
+
+  body {
+    background-color: #2F3E46;
+    color: #CAD2C5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: #52796F;
+    color: white;
+  }
+
+  ::-webkit-scrollbar {
+    width: 5px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #2F3E46;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #52796F;
+    border-radius: 3px;
+  }
+}
+
+/* ── Shared Typography Utilities ── */
+@layer utilities {
+
+  /* Playfair hero headline */
+  .heading-hero {
+    font-family: var(--font-playfair), serif;
+    font-size: clamp(40px, 6vw, 80px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+  }
+
+  /* Playfair section title — dark bg */
+  .heading-section {
+    font-family: var(--font-playfair), serif;
+    font-size: clamp(30px, 4vw, 52px);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: 0px;
+    color: #CAD2C5;
+  }
+
+  /* Playfair section title — light bg */
+  .heading-section-dark {
+    font-family: var(--font-playfair), serif;
+    font-size: clamp(30px, 4vw, 52px);
+    font-weight: 600;
+    line-height: 1.15;
+    color: #2F3E46;
+  }
+
+  /* Inter uppercase label */
+  .label-upper {
+    font-family: var(--font-inter), sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+  }
+
+  /* Inter body */
+  .body-copy {
+    font-family: var(--font-inter), sans-serif;
+    font-size: clamp(15px, 1.4vw, 18px);
+    font-weight: 400;
+    line-height: 1.85;
+    max-width: 680px;
+  }
+
+  /* Inter nav */
+  .nav-text {
+    font-family: var(--font-inter), sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  /* Inter button */
+  .btn-text {
+    font-family: var(--font-inter), sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+}
